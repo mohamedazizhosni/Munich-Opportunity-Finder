@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "slug": "demo-1",
+      "company_name": "Isarlicht Robotics GmbH",
+      "title": "Praktikum Softwareentwicklung (m/w/d)",
+      "description": "<p>Fictional.</p>",
+      "remote": false,
+      "url": "https://jobs.example/1",
+      "tags": [],
+      "job_types": [
+        "internship"
+      ],
+      "location": "München",
+      "created_at": 1798300801
+    },
+    {
+      "slug": "demo-2",
+      "company_name": "Alpenquant Analytics AG",
+      "title": "Machine Learning Intern",
+      "description": "<p>Fictional.</p>",
+      "remote": false,
+      "url": "https://jobs.example/2",
+      "tags": [],
+      "job_types": [],
+      "location": "Garching bei München, Bayern, Germany",
+      "created_at": 1798300802
+    },
+    {
+      "slug": "demo-3",
+      "company_name": "Wiesnwerk Software",
+      "title": "Senior Backend Engineer",
+      "description": "<p>Fictional.</p>",
+      "remote": false,
+      "url": "https://jobs.example/3",
+      "tags": [],
+      "job_types": [
+        "Full Time"
+      ],
+      "location": "Munich",
+      "created_at": 1798300803
+    },
+    {
+      "slug": "demo-4",
+      "company_name": "Eibsee Audio GmbH",
+      "title": "Data Engineering Intern",
+      "description": "<p>Fictional.</p>",
+      "remote": true,
+      "url": "https://jobs.example/4",
+      "tags": [],
+      "job_types": [
+        "Intern"
+      ],
+      "location": "Berlin; Munich",
+      "created_at": 1798300804
+    }
+  ],
+  "links": {
+    "first": "https://jobs.example/api?page=1",
+    "last": null,
+    "prev": null,
+    "next": "https://jobs.example/api?page=2"
+  },
+  "meta": {
+    "current_page": 1
+  }
+}

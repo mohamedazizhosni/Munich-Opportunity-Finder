@@ -14,6 +14,8 @@ def test_defaults_match_example():
     assert settings.http_timeout_seconds == 15
     assert settings.max_retries == 2
     assert settings.request_delay_seconds == 1
+    assert settings.max_pages == 5
+    assert settings.gleif_api_url == "https://api.gleif.org/api/v1"
     example = Path(__file__).resolve().parents[1] / ".env.example"
     assert example.is_file()
     assert Settings(_env_file=example) == settings
@@ -50,6 +52,9 @@ def test_environment_overrides_dotenv_and_defaults(monkeypatch, tmp_path):
         ("max_retries", "1.5"),
         ("request_delay_seconds", "-0.1"),
         ("request_delay_seconds", "inf"),
+        ("max_pages", "0"),
+        ("gleif_api_url", "http://api.gleif.org"),
+        ("gleif_api_url", "https://api.gleif.org/api/v1/"),
     ],
 )
 def test_invalid_setting_is_rejected(monkeypatch, field, value):

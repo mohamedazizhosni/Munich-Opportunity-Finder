@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictional job feed written for this project. Not copied from any vendor. -->
+<jobs xmlns="https://ats.example/ns/jobs" xmlns:geo="https://ats.example/ns/geo">
+  <job id="1001" language="de">
+    <title>Praktikum Softwareentwicklung (m/w/d)</title>
+    <employer><name>Isarlicht Robotics GmbH</name></employer>
+    <locations>
+      <location geo:country="DE">München</location>
+      <location geo:country="DE">Garching bei München</location>
+    </locations>
+    <employmentType>internship</employmentType>
+    <published>2026-12-01</published>
+    <description><![CDATA[<p>Entwicklung von <b>Robotik-Software</b> & Tests.</p>]]></description>
+    <apply href="https://jobs.example/1001/apply"/>
+  </job>
+  <job id="1002" language="en">
+    <title>Machine Learning Intern</title>
+    <employer><name>Alpenquant Analytics AG</name></employer>
+    <locations/>
+    <published> </published>
+  </job>
+</jobs>

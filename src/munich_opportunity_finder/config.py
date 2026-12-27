@@ -31,6 +31,10 @@ class Settings(BaseSettings):
     http_timeout_seconds: float = Field(default=15.0, gt=0)
     max_retries: int = Field(default=2, ge=0)
     request_delay_seconds: float = Field(default=1.0, ge=0)
+    max_pages: int = Field(default=5, ge=1)
+    gleif_api_url: str = Field(
+        default="https://api.gleif.org/api/v1", pattern=r"^https://[^\s?#]+[^\s?#/]$"
+    )
 
     @field_validator("log_level", mode="before")
     @classmethod

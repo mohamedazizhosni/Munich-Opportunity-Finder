@@ -1,0 +1,45 @@
+ .env.example                                    |    10 [32m+[m
+ .gitignore                                      |    58 [32m+[m
+ .python-version                                 |     1 [32m+[m
+ README.md                                       |   163 [32m+[m
+ config/.gitkeep                                 |     0
+ data/bronze/.gitkeep                            |     0
+ data/exports/.gitkeep                           |     0
+ data/quarantine/.gitkeep                        |     0
+ data/silver/.gitkeep                            |     0
+ docs/.gitkeep                                   |     0
+ docs/discovery/README.md                        |   538 [32m++[m
+ docs/discovery/acquisition_matrix.md            |   281 [32m+[m
+ docs/discovery/ats_strategy.md                  |   165 [32m+[m
+ docs/discovery/employer_seeds.csv               |   133 [32m+[m
+ docs/discovery/employer_verification.md         |    76 [32m+[m
+ docs/discovery/geography.md                     |    81 [32m+[m
+ docs/discovery/priority_sources.md              |   433 [32m+[m
+ docs/discovery/source_registry.json             | 10631 [32m++++++++++++++++++++++[m
+ docs/html_parsing.md                            |   131 [32m+[m
+ docs/source_inventory.md                        |   198 [32m+[m
+ notebooks/.gitkeep                              |     0
+ notebooks/01_http_and_source_exploration.ipynb  |   541 [32m++[m
+ notebooks/02_html_parsing_and_extraction.ipynb  |  1376 [32m+++[m
+ pyproject.toml                                  |    30 [32m+[m
+ scripts/.gitkeep                                |     0
+ src/munich_opportunity_finder/__init__.py       |    22 [32m+[m
+ src/munich_opportunity_finder/config.py         |    66 [32m+[m
+ src/munich_opportunity_finder/html_parsing.py   |   196 [32m+[m
+ src/munich_opportunity_finder/logging_config.py |    14 [32m+[m
+ tests/conftest.py                               |    23 [32m+[m
+ tests/fixtures/html/README.md                   |    22 [32m+[m
+ tests/fixtures/html/employer_directory.html     |    56 [32m+[m
+ tests/fixtures/html/employer_table.html         |    19 [32m+[m
+ tests/fixtures/html/empty.html                  |     0
+ tests/fixtures/html/malformed.html              |    24 [32m+[m
+ tests/fixtures/html/missing_fields.html         |    77 [32m+[m
+ tests/fixtures/html/no_results.html             |    10 [32m+[m
+ tests/fixtures/html/redesigned_directory.html   |    10 [32m+[m
+ tests/fixtures/html/unexpected_structure.html   |    11 [32m+[m
+ tests/test_app.py                               |    53 [32m+[m
+ tests/test_config.py                            |    78 [32m+[m
+ tests/test_html_parsing.py                      |   294 [32m+[m
+ tests/test_logging.py                           |    28 [32m+[m
+ uv.lock                                         |  2174 [32m+++++[m
+ 44 files changed, 18023 insertions(+)

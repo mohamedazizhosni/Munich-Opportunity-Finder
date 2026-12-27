@@ -3,11 +3,13 @@
 Munich Opportunity Finder is a local project for researching employers and
 finding software engineering and AI/ML internships in and around Munich.
 
-**Current status (B02)**: The CLI validates settings, configures console
-logging, reports startup and exits. A tested parser turns one fictional HTML
-directory layout into employer records. It is not connected to the CLI yet, and
-no real website has been collected. A table parser is left as a learning exercise.
-Collection, ETL, database storage, AI matching and the user interface are planned.
+**Current status (B03.1)**: Two scripts use real public APIs. One checks employers
+against the GLEIF company register: 14 of 20 sample employers were matched on 27
+December 2026. The other previews possible Munich internships from Arbeitnow without
+saving them. A tested parser also reads one fictional HTML directory layout. The CLI
+itself still only validates settings and configures logging. Two functions are left as
+learning exercises. Validated datasets, database storage, AI matching and the user
+interface are planned.
 
 ## Development approach
 
@@ -62,15 +64,18 @@ Keep the application name public because it appears in the startup log.
 | `MOF_DATA_DIR` | `data` | Absolute path or path relative to the repository root |
 | `MOF_HTTP_TIMEOUT_SECONDS` | `15` | Positive, finite seconds |
 | `MOF_MAX_RETRIES` | `2` | Nonnegative integer, zero disables retries |
-| `MOF_REQUEST_DELAY_SECONDS` | `1` | Nonnegative, finite seconds |
+| `MOF_REQUEST_DELAY_SECONDS` | `1` | Nonnegative, finite seconds between requests to one source |
+| `MOF_MAX_PAGES` | `5` | Positive integer, page limit per search |
+| `MOF_GLEIF_API_URL` | `https://api.gleif.org/api/v1` | HTTPS address without a trailing slash |
 
 The editable installation resolves `bronze`, `silver`, `quarantine` and
 `exports` beneath the data directory, independent of the working directory.
 Loading settings creates no directories. If you change the data root, check
 that Git ignores the new location before storing any data there.
 
-The HTTP values are preliminary defaults for future development. They grant
-no permission to collect data. Each source needs its own access review.
+The API client uses the HTTP values. Keep the delay at 1 or more for GLEIF, which
+allows 60 requests per minute. These settings grant no permission to collect data.
+Each source needs its own access review.
 
 ## Logging and tests
 
@@ -103,8 +108,28 @@ uv run --locked pytest -v
 uv run --locked pytest -v tests/test_app.py::test_main_starts_with_debug_logging
 ```
 
-Parser tests read fictional pages from `tests/fixtures/html/`. Four of them show
-as `xfailed` until the B02 exercise is completed.
+Tests read saved files from `tests/fixtures/`. Eight show as `xfailed` until the B02
+and B03.1 exercises are completed, four for each.
+
+## API acquisition
+
+These scripts send real requests. Run them from the repository root.
+
+```powershell
+uv run --locked python scripts/verify_employers.py
+uv run --locked python scripts/preview_internships.py --pages 5
+```
+
+- **Employer check.** Looks up the employers in `config/gleif_sample.csv`. Uncertain
+  results are marked ambiguous instead of guessed. Raw responses and a summary go to
+  `data/`, which Git ignores.
+- **Internship preview.** Prints listings from [Arbeitnow](https://www.arbeitnow.com) and
+  saves nothing, as its terms allow only personal, temporary viewing. Always confirm a
+  role on the employer's own page.
+
+A company in the register is not proof of a Munich office or an open internship. See
+[API acquisition](docs/api_acquisition.md) for the design, results, source conditions
+and exercise, and `notebooks/03_api_and_structured_data_acquisition.ipynb` for the lesson.
 
 ## HTML parsing
 
