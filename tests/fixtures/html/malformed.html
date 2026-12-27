@@ -1,0 +1,24 @@
+<!-- Fictional fixture. Tags are left open on purpose. -->
+<html><head><meta charset="utf-8"><title>Broken demo
+</title>
+<body>
+<section class="employer-directory">
+  <!-- Card, paragraph and bold tags are never closed. No location is published. -->
+  <article class="employer-card" data-employer-id="bad-001">
+    <h2 class="employer-name">Zugspitz Compilers GmbH</h2>
+    <a class="employer-website" href=https://zugspitz.example/>Website</a>
+    <p class="employer-description">Compiler tools for <b>embedded chips
+  <article class="employer-card" data-employer-id="bad-002">
+    <h2 class="employer-name">Karwendel Labs & Partner</h2>
+    <p class="employer-description">Applied research on batteries.</p>
+    <span class="employer-location">Freising</span>
+    <a class="employer-website" href="http://[broken">Website</a>
+  </article>
+  <!-- The name tag is never closed, so it swallows the following card. -->
+  <article class="employer-card" data-employer-id="bad-003">
+    <div class="employer-name">Watzmann Systems
+  <article class="employer-card" data-employer-id="bad-004">
+    <h2 class="employer-name">Eibsee Audio GmbH</h2>
+    <span class="employer-location">Dachau</span>
+  </article>
+</section>

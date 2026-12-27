@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Fictional fixture written for this project. Not copied from any website. -->
+<html lang="de">
+<head><meta charset="utf-8"><title>Demo-Verzeichnis München</title></head>
+<body>
+<nav><a class="employer-website" href="/not-an-employer">Startseite</a></nav>
+<section class="employer-directory">
+  <!-- Complete card, absolute URLs -->
+  <article class="employer-card" data-employer-id="demo-001">
+    <h2 class="employer-name">Isarlicht Robotics GmbH</h2>
+    <p class="employer-description">Builds <strong>warehouse robots</strong>, sensors &amp; planning software.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Robotics</span>
+    <a class="employer-website" href="https://isarlicht.example/">Website</a>
+    <a class="employer-careers" href="https://jobs.isarlicht.example/open?team=software&amp;lang=en">Careers</a>
+  </article>
+  <!-- Relative URLs: root-relative, then relative to the current path -->
+  <article class="employer-card" data-employer-id="demo-002">
+    <h2 class="employer-name">Alpenquant Analytics AG</h2>
+    <p class="employer-description">Forecasting tools for energy traders.</p>
+    <span class="employer-location">Garching bei München</span>
+    <span class="employer-industry">Data &amp; AI</span>
+    <a class="employer-website" href="/companies/alpenquant">Profile</a>
+    <a class="employer-careers" href="alpenquant/jobs">Careers</a>
+  </article>
+  <!-- Nested layout: same class names, deeper in the tree -->
+  <article class="employer-card" data-employer-id="demo-003">
+    <header><div class="title"><h2 class="employer-name"><a href="/companies/wiesn"><span>Wiesnwerk</span> <em>Software</em></a></h2></div></header>
+    <div class="body">
+      <div class="employer-description"><p>Scheduling software.</p> <p>Used by event teams.</p></div>
+      <ul><li><span class="employer-location">Unterföhring<br>Bayern</span></li><li><span class="employer-industry">Software</span></li></ul>
+    </div>
+    <footer><a class="employer-website" href="//wiesnwerk.example/de">Website</a>
+      <a class="employer-careers" href="../careers/wiesnwerk">Careers</a></footer>
+  </article>
+  <!-- German characters, an entity and a non-breaking space -->
+  <article class="employer-card" data-employer-id="demo-004">
+    <h2 class="employer-name">Müller &amp; Söhne Größenmesstechnik&nbsp;KG</h2>
+    <p class="employer-description">Präzise Messgeräte für Straßen und Brücken – seit 1987.</p>
+    <span class="employer-location">Gr&auml;felfing</span>
+    <span class="employer-industry">Messtechnik</span>
+    <a class="employer-website" href="https://größenmesstechnik.example/über-uns">Website</a>
+    <a class="employer-careers" href="https://größenmesstechnik.example/karriere">Karriere</a>
+  </article>
+  <!-- Exact duplicate of demo-001: the parser must keep it -->
+  <article class="employer-card" data-employer-id="demo-001">
+    <h2 class="employer-name">Isarlicht Robotics GmbH</h2>
+    <p class="employer-description">Builds <strong>warehouse robots</strong>, sensors &amp; planning software.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Robotics</span>
+    <a class="employer-website" href="https://isarlicht.example/">Website</a>
+    <a class="employer-careers" href="https://jobs.isarlicht.example/open?team=software&amp;lang=en">Careers</a>
+  </article>
+</section>
+</body>
+</html>

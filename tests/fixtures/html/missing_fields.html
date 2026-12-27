@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Fictional fixture written for this project. Not copied from any website. -->
+<html lang="en">
+<head><meta charset="utf-8"><title>Demo directory with gaps</title></head>
+<body>
+<section class="employer-directory">
+  <!-- Missing name: no element -->
+  <article class="employer-card" data-employer-id="gap-001">
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website" href="https://ohnename.example/">Website</a>
+    <a class="employer-careers" href="https://ohnename.example/jobs">Careers</a>
+  </article>
+  <!-- Missing name: element is blank -->
+  <article class="employer-card" data-employer-id="gap-002">
+    <h2 class="employer-name"> &nbsp; </h2>
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website" href="https://leername.example/">Website</a>
+    <a class="employer-careers" href="https://leername.example/jobs">Careers</a>
+  </article>
+  <!-- Missing description -->
+  <article class="employer-card" data-employer-id="gap-003">
+    <h2 class="employer-name">Lechblick Data GmbH</h2>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website" href="https://lechblick.example/">Website</a>
+    <a class="employer-careers" href="https://lechblick.example/jobs">Careers</a>
+  </article>
+  <!-- Missing location -->
+  <article class="employer-card" data-employer-id="gap-004">
+    <h2 class="employer-name">Ammertal Vision GmbH</h2>
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website" href="https://ammertal.example/">Website</a>
+    <a class="employer-careers" href="https://ammertal.example/jobs">Careers</a>
+  </article>
+  <!-- Missing website: link has no href -->
+  <article class="employer-card" data-employer-id="gap-005">
+    <h2 class="employer-name">Loisach Mobility GmbH</h2>
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website">Website</a>
+    <a class="employer-careers" href="https://loisach.example/jobs">Careers</a>
+  </article>
+  <!-- Missing career URL: href is blank -->
+  <article class="employer-card" data-employer-id="gap-006">
+    <h2 class="employer-name">Würmtal Cloudworks GmbH</h2>
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website" href="https://wuermtal.example/">Website</a>
+    <a class="employer-careers" href=" ">Careers</a>
+  </article>
+  <!-- Links are present but unusable -->
+  <article class="employer-card" data-employer-id="gap-007">
+    <h2 class="employer-name">Tegernsee Embedded GmbH</h2>
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-location">München</span>
+    <span class="employer-industry">Software</span>
+    <a class="employer-website" href="javascript:void(0)">Website</a>
+    <a class="employer-careers" href="#">Careers</a>
+  </article>
+  <!-- Missing record ID and industry -->
+  <article class="employer-card">
+    <h2 class="employer-name">Starnberg Semantics GmbH</h2>
+    <p class="employer-description">Fictional company used to test missing fields.</p>
+    <span class="employer-location">München</span>
+    <a class="employer-website" href="https://starnberg.example/">Website</a>
+    <a class="employer-careers" href="https://starnberg.example/jobs">Careers</a>
+  </article>
+</section>
+</body>
+</html>

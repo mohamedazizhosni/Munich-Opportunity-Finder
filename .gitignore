@@ -1,0 +1,58 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+.venv-*/
+
+# Test, notebook and tool caches
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local logs and secrets
+logs/
+*.log
+*.log.*
+.env
+.env.*
+!.env.example
+.envrc
+secrets/
+secrets.*
+credentials.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Private documents, including CVs stored outside the private directory
+/private/
+cv/
+cvs/
+resumes/
+*cv*.pdf
+*cv*.doc*
+*resume*.pdf
+*resume*.doc*
+*lebenslauf*.pdf
+*lebenslauf*.doc*
+
+# Keep only the four directory markers under local project data.
+/data/*
+!/data/bronze/
+!/data/silver/
+!/data/quarantine/
+!/data/exports/
+/data/*/*
+!/data/*/.gitkeep
